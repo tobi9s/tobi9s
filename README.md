@@ -10,7 +10,7 @@ Besides that, I am a simple developer with strong interests in software developm
 
 | Company | Period | Role | Focus |
 |--------|------|-------|-------|
-| University  of Agder | 01/27 - present | Research Assistant | Impact of emerging technologies on software development |
-| TRUMPF SE & Co. KG | 03/26 - 08/26 | AI Engineer Intern | Agentic AI for knowledge retrieval & condition monitoring |
+| University  of Agder | 01/27 - present | Research Assistant - Software Development | Impact of emerging technologies on software development |
+| TRUMPF SE & Co. KG | 03/26 - 08/26 | Software Engineer Intern | Agentic AI for knowledge retrieval & condition monitoring |
 | LEONHARD WEISS GmbH & Co. KG | 07/25 - 02/26 | Software Engineer Intern | RAG, ETL & Evaluation pipelines |
 | LEONHARD WEISS GmbH & Co. KG | 07/24 - 12/24 | CRM & IT Intern | CRM administration, customizing & test management |
